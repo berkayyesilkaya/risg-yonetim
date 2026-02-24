@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RİSG YÖNETİM - Teklif Alın">
+    <title>Teklif Al — RİSG YÖNETİM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .teklif-page {
+            min-height: 100vh;
+            background: var(--gray-50);
+            padding: 120px 0 80px;
+        }
+
+        .teklif-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .teklif-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 0.75rem;
+        }
+
+        .teklif-header p {
+            color: var(--gray-600);
+            font-size: 1.1rem;
+            max-width: 580px;
+            margin: 0 auto;
+        }
+
+        .teklif-card {
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            padding: 3rem;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        .form-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .form-section-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            border-bottom: 2px solid var(--gray-100);
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gray-700);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 2px solid var(--gray-200);
+            border-radius: 8px;
+            font-family: var(--font-primary);
+            font-size: 0.95rem;
+            color: var(--gray-800);
+            background: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.08);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        /* Checkboxes for services */
+        .services-checkboxes {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.75rem 1rem;
+            border: 2px solid var(--gray-200);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--gray-700);
+        }
+
+        .checkbox-item:hover {
+            border-color: var(--primary-blue-light);
+            background: rgba(59, 130, 246, 0.04);
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary-blue);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .checkbox-item.checked {
+            border-color: var(--primary-blue);
+            background: rgba(30, 58, 138, 0.05);
+            color: var(--primary-blue);
+        }
+
+        .submit-area {
+            text-align: center;
+            padding-top: 1rem;
+        }
+
+        .submit-area .btn-primary {
+            padding: 14px 60px;
+            font-size: 1rem;
+        }
+
+        .submit-note {
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: var(--gray-400);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            transition: color 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--primary-blue-light);
+        }
+
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .success-message .success-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .success-message h2 {
+            color: var(--primary-blue);
+            margin-bottom: 0.75rem;
+        }
+
+        .success-message p {
+            color: var(--gray-600);
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 640px) {
+            .teklif-card {
+                padding: 1.5rem;
+            }
+
+            .form-row,
+            .services-checkboxes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.svg" alt="RİSG YÖNETİM Logo" id="logo">
+                    <span class="logo-text">RİSG<br>YÖNETİM</span>
+                </div>
+                <div class="nav-buttons">
+                    <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="teklif-page">
+        <div class="container">
+            <a href="index.html" class="back-link">← Ana Sayfaya Dön</a>
+
+            <div class="teklif-header">
+                <h1>Teklif Alın</h1>
+                <p>Formu doldurun, en kısa sürede sizinle iletişime geçerek ihtiyacınıza özel teklif sunalım.</p>
+            </div>
+
+            <div class="teklif-card">
+                <form id="teklifForm">
+
+                    <!-- İletişim Bilgileri -->
+                    <div class="form-section">
+                        <div class="form-section-title">📋 İletişim Bilgileri</div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="ad">Ad Soyad *</label>
+                                <input type="text" id="ad" placeholder="Adınız Soyadınız" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="firma">Firma / Site Adı</label>
+                                <input type="text" id="firma" placeholder="Firma ya da site adı">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="telefon">Telefon *</label>
+                                <input type="tel" id="telefon" placeholder="05XX XXX XX XX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-posta *</label>
+                                <input type="email" id="email" placeholder="ornek@email.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mülk Bilgileri -->
+                    <div class="form-section">
+                        <div class="form-section-title">🏢 Mülk / Proje Bilgileri</div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="mulkTipi">Mülk Tipi *</label>
+                                <select id="mulkTipi" required>
+                                    <option value="" disabled selected>Seçiniz</option>
+                                    <option>Site / Konut Projesi</option>
+                                    <option>Apartman</option>
+                                    <option>Plaza / İş Merkezi</option>
+                                    <option>Alışveriş Merkezi</option>
+                                    <option>Fabrika / Sanayi</option>
+                                    <option>Diğer</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="daireSayisi">Daire / Birim Sayısı</label>
+                                <select id="daireSayisi">
+                                    <option value="" disabled selected>Seçiniz</option>
+                                    <option>1–20</option>
+                                    <option>21–50</option>
+                                    <option>51–100</option>
+                                    <option>101–200</option>
+                                    <option>200+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="adres">Proje Adresi / İlçe</label>
+                            <input type="text" id="adres" placeholder="İlçe veya adres">
+                        </div>
+                    </div>
+
+                    <!-- İhtiyaç Duyulan Hizmetler -->
+                    <div class="form-section">
+                        <div class="form-section-title">🛠️ İhtiyaç Duyulan Hizmetler</div>
+                        <div class="services-checkboxes" id="servicesGrid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="site-yonetimi"> Site ve Apartman Yönetimi
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="bahce-peyzaj"> Bahçe ve Peyzaj
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="guvenlik"> Güvenlik Hizmetleri
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="havuz"> Havuz Bakım
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="teknik"> Teknik Hizmetler
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="temizlik"> Temizlik Hizmetleri
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="aidat"> Aidat Takip ve Muhasebe
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" value="hukuk"> Hukuk Danışmanlığı
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Notlar -->
+                    <div class="form-section">
+                        <div class="form-section-title">💬 Ek Notlar</div>
+                        <div class="form-group">
+                            <label for="notlar">Eklemek istediğiniz bilgiler</label>
+                            <textarea id="notlar" placeholder="Proje hakkında ek bilgiler, özel talepler..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="submit-area">
+                        <button type="submit" class="btn btn-primary">Teklif Talep Et</button>
+                        <p class="submit-note">* ile işaretli alanlar zorunludur. En geç 1 iş günü içinde dönüş yapılır.
+                        </p>
+                    </div>
+                </form>
+
+                <!-- Başarı mesajı -->
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon">✅</div>
+                    <h2>Talebiniz Alındı!</h2>
+                    <p>Talebiniz alınmıştır. En kısa sürede sizlerle iletişime geçeceğiz.</p>
+                    <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Logo
+        function generateLogo() {
+            const logo = document.getElementById('logo');
+            if (!logo) return;
+            const canvas = document.createElement('canvas');
+            canvas.width = 100; canvas.height = 100;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#1e3a8a';
+            ctx.beginPath();
+            ctx.arc(50, 50, 45, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 28px Inter, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('R', 50, 50);
+            logo.src = canvas.toDataURL();
+        }
+        window.addEventListener('load', generateLogo);
+
+        // Checkbox highlight
+        document.querySelectorAll('.checkbox-item').forEach(item => {
+            const cb = item.querySelector('input[type="checkbox"]');
+            cb.addEventListener('change', () => {
+                item.classList.toggle('checked', cb.checked);
+            });
+        });
+
+        // Form submit
+        document.getElementById('teklifForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('teklifForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        });
+    </script>
+</body>
+
+</html>

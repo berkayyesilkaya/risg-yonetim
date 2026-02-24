@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RİSG YÖNETİM - Profesyonel Tesis, Site, Apartman ve Bina Yönetimi Hizmetleri">
+    <title>RİSG YÖNETİM - Profesyonel Tesis Yönetimi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.svg" alt="RİSG YÖNETİM Logo" id="logo">
+                    <span class="logo-text">RİSG<br>YÖNETİM</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#ana-sayfa" class="nav-link active">Ana Sayfa</a></li>
+                    <li><a href="#hakkimizda" class="nav-link">Hakkımızda</a></li>
+                    <li><a href="#hizmetlerimiz" class="nav-link">Hizmetlerimiz</a></li>
+                    <li><a href="#referanslar" class="nav-link">Referanslarımız</a></li>
+                    <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <a href="teklif.html" class="btn btn-primary">Teklif Al</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider" id="ana-sayfa">
+        <div class="slider-container">
+            <div class="slide active">
+                <div class="slide-background" style="background-image: url('hero1.jpg')"></div>
+                <div class="slide-overlay"></div>
+                <div class="container">
+                    <div class="slide-content">
+                        <h1 class="slide-title">"PROFESYONEL TESİS YÖNETİMİ"</h1>
+                        <p class="slide-description">Site, apartman ve bina yönetiminde şeffaf, dürüst ve tarafsız
+                            hizmet anlayışımızla yaşam alanlarınıza değer katıyoruz. Tecrübeli kadromuzla huzurlu bir
+                            yaşam sunuyoruz.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-background" style="background-image: url('hero2.jpg')"></div>
+                <div class="slide-overlay"></div>
+                <div class="container">
+                    <div class="slide-content">
+                        <h1 class="slide-title">"HUZURLU YAŞAM ALANLARI"</h1>
+                        <p class="slide-description">Temizlikten teknik bakıma, bahçe peyzajından havuz bakımına kadar
+                            tüm ihtiyaçlarınızı tek elden profesyonelce yönetiyoruz. Siz keyfini çıkarın, gerisini bize
+                            bırakın.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-background" style="background-image: url('hero3.jpg')"></div>
+                <div class="slide-overlay"></div>
+                <div class="container">
+                    <div class="slide-content">
+                        <h1 class="slide-title">"ÇÖZÜM ORTAĞINIZ"</h1>
+                        <p class="slide-description">Hukuk danışmanlığı, aidat takibi ve muhasebe hizmetleri ile yönetim
+                            süreçlerinizi kolaylaştırıyoruz. RİSG YÖNETİM olarak her zaman yanınızdayız.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-arrow slider-prev" id="prevSlide">‹</button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-arrow slider-next" id="nextSlide">›</button>
+            </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="hizmetlerimiz">
+        <div class="container">
+            <h2 class="section-title">Hizmetlerimiz</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Site ve Apartman Yönetimi</h3>
+                    <p>● Profesyonel yönetici hizmetleri</p>
+                    <p>● Komşuluk ilişkileri ve süreç yönetimi</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌳</div>
+                    <h3>Bahçe ve Peyzaj</h3>
+                    <p>● Çim biçme ve yeşil alan bakımı</p>
+                    <p>● Gübreleme, sulama ve budama</p>
+                    <p>● Peyzaj düzenleme ve bitkilendirme</p>
+                    <p>● Zararlılarla mücadele ve ilaçlama</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Güvenlik Hizmetleri</h3>
+                    <p>● 5188 sayılı yasaya uygun özel güvenlik</p>
+                    <p>● Çözüm ortağımız LAL Güvenlik ile</p>
+                    <p>● Danışmanlık ve risk analizi</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏊</div>
+                    <h3>Havuz Bakım</h3>
+                    <p>● Kimyasal denge ve pH kontrolü</p>
+                    <p>● Filtre ve pompa temizliği</p>
+                    <p>● Periyodik su analizleri</p>
+                    <p>● Sezonluk açılış ve kış bakımı</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Teknik Hizmetler</h3>
+                    <p>● Elektrik, su, tesisat bakım onarım</p>
+                    <p>● Asansör ve jeneratör takibi</p>
+                    <p>● Aydınlatma sistemleri kontrolü</p>
+                    <p>● Periyodik teknik kontroller</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Temizlik Hizmetleri</h3>
+                    <p>● Ortak alan temizliği ve hijyen</p>
+                    <p>● Çöp toplama ve atık yönetimi</p>
+                    <p>● Sert zemin cilalama ve bakım</p>
+                    <p>● Dış cephe ve cam temizliği</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Aidat Takip ve Muhasebe</h3>
+                    <p>● Aidat ve gider paylaşımlarının hesabı</p>
+                    <p>● Şeffaf gelir-gider raporlaması</p>
+                    <p>● Banka entegrasyonu ve borç takibi</p>
+                    <p>● Personellerin maaşlarını ödemek</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚖️</div>
+                    <h3>Hukuk Danışmanlığı</h3>
+                    <p>● KMK (Kat Mülkiyeti Kanunu) danışmanlığı</p>
+                    <p>● Aidat icra takipleri ve hukuksal süreçler</p>
+                    <p>● Sözleşme yönetimi ve hukuki destek</p>
+                    <p>● Anlaşmazlıkların hukuki çözümü</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- References Section -->
+    <section class="references" id="referanslar">
+        <div class="container">
+            <h2 class="section-title">Referanslarımız</h2>
+            <div class="references-grid">
+                <div class="ref-item">PLAY-TOYS</div>
+                <div class="ref-item">BİLGEİNOX MİLİMETRE</div>
+                <div class="ref-item">AK MÜHENDİSLİK</div>
+                <div class="ref-item">PMR RÖNESANS</div>
+                <div class="ref-item">PERFORE34</div>
+                <div class="ref-item">DEMİRLİ YAPI</div>
+                <div class="ref-item">DRAGOS BAŞYAPIT SİTESİ</div>
+                <div class="ref-item">BİRLİK YAPI ADAPARK SİTESİ</div>
+                <div class="ref-item">ELLS ÇENGELKÖY SİTESİ</div>
+                <div class="ref-item">ELLS KARTAL SİTESİ</div>
+                <div class="ref-item">ESENPARK</div>
+                <div class="ref-item">ARCHERSON GLOBAL YATIRIM</div>
+                <div class="ref-item">KAŞİFOĞLU OSGB</div>
+                <div class="ref-item">UNIVERSAL BELGELENDİRME</div>
+                <div class="ref-item">AĞAOĞLU YAPI GRUP</div>
+                <div class="ref-item">KARTAL İSTMARİNA (JOLLY JOKER)</div>
+                <div class="ref-item">TANZ DİSKO</div>
+                <div class="ref-item">ARSHAN YAPI</div>
+                <div class="ref-item">FİNAL OKULLARI</div>
+                <div class="ref-item">EMAY YAPI</div>
+                <div class="ref-item">KENTPARK</div>
+                <div class="ref-item">EUROTEK ÇEVRE SAĞLIĞI</div>
+                <div class="ref-item">MONREVE EYÜP SİTESİ</div>
+                <div class="ref-item">AYDINOĞLU YAPI</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="hakkimizda">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Hakkımızda</h2>
+                    <h3>"Profesyonel Yönetim, Huzurlu Yaşam"</h3>
+                    <p>Profesyonel Site, Bina, Apartman Yönetimi konusunda yılların oluşturduğu tecrübemiz ve bilgi
+                        birikimimiz en büyük sermayemizdir. Sizlere dürüst, şeffaf ve tarafsız hizmet vermeyi bu tecrübe
+                        ve deneyimlere borçluyuz.</p>
+                    <p>Modern şehirleşmenin bir sonucu olarak site ve apartmanlarda bina sakinlerinin büyük bir
+                        çoğunluğu yoğun bir iş temposu içerisinde çalışmaktadır. Hepimizin zamanı değerli ve kıymetli;
+                        firmamız sizlerin hayatını kolaylaştırmak, mutlu ve huzurlu bir yaşam konforu sunmak için
+                        çalışmaktadır.</p>
+                    <p><strong>Misyonumuz:</strong> Risg Danışmanlık, hizmet sağladığı kuruluşların ana faaliyetlerine
+                        odaklanmasında çözüm ortağı rolünü üstlenmektedir. Şeffaf ve tarafsız yönetim şeklini kendine
+                        amaç edinmiştir.</p>
+                    <p><strong>Vizyonumuz:</strong> Sosyal yaşam alanlarında bireylerin hayatına anlam katarak,
+                        Türkiye’nin en iyi "Tesis ve Site Yönetimi" firmaları arasında yer almaktır.</p>
+                </div>
+                <div class="about-image">
+                    <img src="about.jpeg" alt="Yönetim Ekibi" id="aboutImage">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="iletisim">
+        <div class="container">
+            <h2 class="section-title">İletişim</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Bizimle İletişime Geçin</h3>
+                    <p>Site ve bina yönetimi ihtiyaçlarınız için 7/24 hizmetinizdeyiz. Profesyonel çözümler için bizi
+                        arayabilirsiniz!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>📞 Telefon:</strong>
+                            <p>0 507 265 55 10<br>0 216 802 58 00</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>📧 E-posta:</strong>
+                            <p>risgyonetim@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>📍 Adres:</strong>
+                            <p>Bostancı Mah. Şemsettin Günaltay Cad. Didem Ap. B Blok NO:15/1 Kadıköy/İSTANBUL</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Adınız Soyadınız" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="E-posta Adresiniz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Telefon Numaranız" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mesajınız" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="#ana-sayfa">Ana Sayfa</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="#hizmetlerimiz">Hizmetlerimiz</a></li>
+                        <li><a href="#referanslar">Referanslarımız</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Hizmetlerimiz</h4>
+                    <ul>
+                        <li><a href="#hizmetlerimiz">Site Yönetimi</a></li>
+                        <li><a href="#hizmetlerimiz">Bahçe & Peyzaj</a></li>
+                        <li><a href="#hizmetlerimiz">Teknik Hizmetler</a></li>
+                        <li><a href="#hizmetlerimiz">Temizlik Hizmetleri</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>İletişim</h4>
+                    <p>📞 0 507 265 55 10</p>
+                    <p>📧 risgyonetim@gmail.com</p>
+                    <p>📍 Kadıköy, İSTANBUL</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RİSG YÖNETİM. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
